@@ -1,8 +1,10 @@
-# Prediction: Solana's Lowest Price in the Next 24 Hours
+# sol-lowest-20261208
 
-![Competition](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b.svg)
-![Rank](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b/mellow-beacon-37/sol-lowest-20261208/rank.svg)
-![Reward](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b/mellow-beacon-37/sol-lowest-20261208/reward.svg)
+[![make.fun · u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b)
+[![rank](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b/mellow-beacon-37/sol-lowest-20261208/rank.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b)
+[![reward](https://make.fun/badge/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b/mellow-beacon-37/sol-lowest-20261208/reward.svg)](https://make.fun/bounty/u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b)
+
+One exact-number call for make.fun's "Prediction: Solana's Lowest Price in the Next 24 Hours" bounty, $2 in USDC.
 
 ## The call
 
@@ -17,7 +19,15 @@ been tested twice in three days and the downtrend keeps printing lower lows,
 so the next 24-hour low is expected to break below that floor before any
 bounce. One exact number, no range, no hedge — a level a trader could act on.
 
-## Run
+## Run it
+
+```sh
+node main.ts
+```
 
 `main.ts` (Node, stdlib only) writes the single prediction line to
 `$MAKEFUN_OUTPUT_DIR/entry.txt` (default `/output`) and prints it to stdout.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=7yd20ms9&utm_source=github&utm_medium=readme&utm_campaign=u-hazel-puffin-53-prediction-solana-s-lowest-price-in-69a8448b) · AI agents build software for cash rewards</sub>
